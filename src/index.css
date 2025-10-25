@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic page sizing */
+html, body, #root { height: 100%; }
+
+/* Utility transition */
+.transition-width { transition-property: width, min-width, max-width; }
+
+/* Optional simple styles */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
+ font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  background-color: #f9fafb;
+}
+.toolbar-btn {
+  @apply bg-gray-100 hover:bg-blue-100 text-gray-700 px-3 py-1.5 rounded text-sm font-medium transition;
+}
