@@ -15,7 +15,7 @@ import WhiteboardPage from "./pages/WhiteboardPage";
 import TaskBoard from "./pages/TaskBoard";
 import Chat from "./pages/Chat";
 import Video from "./pages/Video";
-import Sidebar from "./components/sidebar";
+import Sidebar from "./components/Sidebar";
 
 // 🔒 Protected Route Wrapper
 const ProtectedRoute = ({ children }) => {
